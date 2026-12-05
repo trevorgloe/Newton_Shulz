@@ -1,3 +1,8 @@
+# Compares NS alone, NS(k)+CG and Cholesky on synthetic and diamonds kernel matrices,
+# and checks the NS convergence criterion for each.
+# Run from tests/: python run_kernel_tests.py (use --quick for a small test run)
+# Output: tests/results/
+
 import argparse
 import random
 import sys
