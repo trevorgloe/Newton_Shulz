@@ -1,3 +1,8 @@
+# Runs the reverse pipeline and trace estimation tests.
+# Needs run_kernel_tests.py in the same folder (does not need to be run first).
+# Run from tests/: python run_extra_tests.py
+# Output: tests/results/
+
 import random
 import time
 
